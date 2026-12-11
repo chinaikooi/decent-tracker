@@ -1,4 +1,4 @@
-# tracker.py: tracks Decent DE1 machine configurations and prices
+# tracker.py: tracks Decent DE1 machine configurations, prices and sale serial numbers
 import json
 import pathlib
 import requests
@@ -9,15 +9,20 @@ PAGES = {
     "de1_sale": "https://decentespresso.com/de1_sale",
 }
 
+# Serial numbers to watch for, and which sale machine they belong to
+WATCH_MODEL = "220V MASHUP2"
+WATCHED_SERIALS = {"13059", "13060", "13061", "13062"}
+
 HEADERS = {"User-Agent": "Mozilla/5.0 (decent-tracker; personal change monitor)"}
+SERIALS_URL = "https://decentespresso.com/serials_sale.adp?action=list&sku="
 
 out_dir = pathlib.Path("snapshots")
 out_dir.mkdir(exist_ok=True)
 
 
-def get_machine_prices(soup):
-    """Read the hidden product data block and return one line per machine and currency."""
-    rows = []
+def get_products(soup):
+    """Read the hidden product data block: returns a list of (name, sku, offers)."""
+    products = []
     for tag in soup.find_all("script", type="application/ld+json"):
         try:
             data = json.loads(tag.string or "")
@@ -29,16 +34,12 @@ def get_machine_prices(soup):
                 offers = product.get("offers", [])
                 if isinstance(offers, dict):
                     offers = [offers]
-                for offer in offers:
-                    stock = offer.get("availability", "").split("/")[-1]
-                    rows.append(
-                        f'{product.get("name")} | {offer.get("price")} {offer.get("priceCurrency")}'
-                        f' | {stock} | {product.get("sku")}'
-                    )
-    return rows
+                products.append((product.get("name"), product.get("sku"), offers))
+    return products
 
 
 all_prices = set()
+sale_skus = {}   # MASHUP sale machine name -> its product code
 
 for name, url in PAGES.items():
     try:
@@ -51,7 +52,14 @@ for name, url in PAGES.items():
     soup = BeautifulSoup(response.text, "html.parser")
 
     # 1) Prices and versions from the hidden product data
-    all_prices.update(get_machine_prices(soup))
+    for product_name, sku, offers in get_products(soup):
+        if product_name and "MASHUP" in product_name and sku:
+            sale_skus[product_name] = sku
+        for offer in offers:
+            stock = offer.get("availability", "").split("/")[-1]
+            all_prices.add(
+                f"{product_name} | {offer.get('price')} {offer.get('priceCurrency')} | {stock} | {sku}"
+            )
 
     # 2) Visible text (configuration details on the sale page)
     for tag in soup(["script", "style", "noscript"]):
@@ -63,3 +71,25 @@ for name, url in PAGES.items():
 
 (out_dir / "machine_prices.txt").write_text("\n".join(sorted(all_prices)) + "\n", encoding="utf-8")
 print(f"Saved machine_prices: {len(all_prices)} price lines")
+
+# 3) Serial numbers for sale on each MASHUP machine
+serial_lines = []
+watched_found = []
+for product_name, sku in sorted(sale_skus.items()):
+    try:
+        data = requests.get(SERIALS_URL + sku, headers=HEADERS, timeout=30).json()
+    except (requests.RequestException, ValueError) as error:
+        print(f"Could not fetch serials for {product_name}: {error}")
+        continue
+    for unit in data.get("serials", []):
+        serial = str(unit.get("sn"))
+        status = unit.get("status")
+        serial_lines.append(f"{product_name} | {serial} | {status}")
+        if WATCH_MODEL in product_name and serial in WATCHED_SERIALS:
+            watched_found.append(f"{serial} ({status})")
+
+(out_dir / "sale_serials.txt").write_text("\n".join(serial_lines) + "\n", encoding="utf-8")
+(out_dir / "watched_serials_found.txt").write_text(
+    "\n".join(watched_found) + ("\n" if watched_found else ""), encoding="utf-8"
+)
+print(f"Saved sale_serials: {len(serial_lines)} units; watched found: {watched_found or 'none'}")
