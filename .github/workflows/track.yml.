@@ -1,0 +1,27 @@
+name: Track Decent Espresso
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # every day at 02:17 UTC = 10:17 AM Malaysia time
+  workflow_dispatch:       # adds a "Run workflow" button so you can run it by hand
+
+permissions:
+  contents: write          # lets the robot save files into your repository
+
+jobs:
+  track:
+    runs-on: ubuntu-latest                 # a free computer at GitHub
+    steps:
+      - uses: actions/checkout@v4          # copy your repository onto it
+      - uses: actions/setup-python@v5      # install Python
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4   # install the two libraries
+      - run: python tracker.py                     # run your script
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots
+          git diff --staged --quiet || git commit -m "Update snapshots $(date -u +%F)"
+          git push
