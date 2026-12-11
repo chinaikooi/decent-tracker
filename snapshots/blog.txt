@@ -1,0 +1,202 @@
+Decent Espresso blog
+Machines
+Machines
+About our machines
+DE1
+Bengle
+Compare models
+What's included?
+Prices
+More info
+Warranty
+Reviews
+FAQs
+Why buy a Decent?
+Machine accessories
+Customize & parts
+Refill & drain
+Coffee cart
+Countersink kit
+Gasket
+Suitcase
+Accessories
+Sale
+New
+Scale
+Half Decent Scale
+Cocktails
+Indian cooking
+Coffee
+Tamper
+Shower screen
+Basket
+Puck rake
+Knockbox
+Funnel
+Portafilter stand
+Tamping cradle
+Portafilter
+Milk
+Milk jug
+Rinser
+Cup
+Thermometer
+Tea & filter
+Tea portafilter
+Filter basket
+Info
+Documents
+App Downloads
+Derek answer bot
+Guides
+DE1 Quickstart Guide
+DE1 manual
+DE1app guide
+Coffee books
+Decent profiling
+Profile guide
+First Decent espresso
+Decent
+Contact us
+Factory Cafe
+About us
+Your orders
+Previous orders
+Ship to
+Currency
+Blog
+Bengle: ready for espresso in 72 seconds, ready to steam 20 seconds later
+dcamp explainer video
+First look at Bengle in London
+Introducing Decent Cocktails
+All blog posts
+Videos
+Why a portafilter funnel improves every espresso shot!
+Stacky: The space-saving latte cup for busy cafés
+Portafilter stands: an essential barista tool
+How Bengle is different: Decent’s next leap in espresso
+Works in Progress - Decent Espresso
+Decent DE1 - The World's Most Convenient Espresso Machine?
+All videos
+Customers
+Languages
+Deutsch
+Français
+Español
+العربية
+한글
+繁體
+簡體
+Menu
+Shop
+Machines
+DE1
+Bengle
+Accessories
+Half Decent Scale
+Tamper
+Funnel
+Owners
+Guides
+Documents
+App Downloads
+Warranty
+FAQs
+Derek answer bot
+Community
+Decent Forum
+Instagram
+Youtube
+WhatsApp
+Discord
+Home Barista
+Facebook Group
+Contact us
+News from Decent
+subscribe
+Decent's own text and photos may be reused under a Creative Commons Attribution 4.0 license.
+CC BY 4.0
+·
+Details
+Decent Espresso blog
+Sort
+Newest
+Popular
+A–Z
+RSS
+Search
+2026-11-05
+Bengle: ready for espresso in 72 seconds, ready to steam 20 seconds later
+With its new heat-up, Bengle is ready for espresso 72 seconds after waking, and ready to steam 20 seconds later.
+[
+more
+]
+2026-10-28
+dcamp explainer video
+The dcamp help page now shows the explainer video, at the top, with an (X) button to hide it forever.
+The goal is both to explain all the many dcamp features, but also to let potential machine buyers, what the community interaction will be like.
+Many DE1 reviews have expressed that Decent's community is one of the most valuable aspects of buying a machine from us. However, the Basecamp software we used for the past decade had issues (it was never meant for forums, but for intra-company use), which is why I have been working on a home-brewed forum app for the past six months.
+[
+more
+]
+2026-10-26
+First look at Bengle in London
+How Bengle's first public showing in London went, at Scenery coffee roasters in Southwark on 31 October, with a short video of the afternoon.
+[
+more
+]
+2026-10-26
+Introducing Decent Cocktails
+Free recipes from two of the best cocktail bar books, with every ingredient weighed in grams, and a step-by-step maker for our Half Decent Scale.
+[
+more
+]
+2026-10-23
+Bengle's Dual Lever Pump Explained
+Bengle's new dual lever pump is silent, reaches 20mL/s, and measures water volume accurately by pairing two lever-style pistons so one refills while the other pumps. An animation shows how it works.
+[
+more
+]
+2026-10-19
+Our new "Decaid" app now talks to grinders
+With smart grinders from Mahlkonig, Bentwood and Bookoo now appearing (and more coming!) we wanted to have a "driver architecture" like Windows has, where anyone can write a driver for a device, and it just works with our app.
+[
+more
+]
+2026-10-16
+Decaid 0.9.0 — Bring Your Driver
+New driver runtime and support for grinders!
+[
+more
+]
+2026-09-21
+Bengle's upcoming infrared milk probe
+Tthe infrared milk sensor that will fit on Bengle can read the temperature of the milk without being immersed in it.  Steam can auto-stop at the temperature you want, there's very little cleanup, and the steam wand remains pro and easy to move, unlike steam wands that embed a temperature probe in the wand itself.
+[
+more
+]
+2026-09-15
+Bengle steaming a latte in 10 seconds.
+Bengle steaming a latte in ten seconds.
+[
+more
+]
+2026-08-25
+Employees Suck
+My provocative 2008 LeWeb talk on running a real, profitable company with almost no employees — re-edited with the original slides re-synced.
+[
+more
+]
+2026-08-20
+Bengle's first complete espresso
+Yesterday we finally made our first espresso with a complete Bengle espresso machine.
+[
+more
+]
+2026-08-18
+New: shot history graphs on the web
+Ever since reading Edward Tufte's Envisioning Information, I've wanted to view my espresso shots with a "ghosts from the past" approach. Lines from many previous shots are faintly drawn, but in such a way that as each line crosses over another, it makes the result darker. This lets you compare the current espresso to your past ones, simply communicated.
+[
+more
+]
+More posts

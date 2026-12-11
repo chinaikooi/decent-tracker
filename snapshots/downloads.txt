@@ -1,0 +1,203 @@
+Espresso Machine Software Downloads
+Machines
+Machines
+About our machines
+DE1
+Bengle
+Compare models
+What's included?
+Prices
+More info
+Warranty
+Reviews
+FAQs
+Why buy a Decent?
+Machine accessories
+Customize & parts
+Refill & drain
+Coffee cart
+Countersink kit
+Gasket
+Suitcase
+Accessories
+Sale
+New
+Scale
+Half Decent Scale
+Cocktails
+Indian cooking
+Coffee
+Tamper
+Shower screen
+Basket
+Puck rake
+Knockbox
+Funnel
+Portafilter stand
+Tamping cradle
+Portafilter
+Milk
+Milk jug
+Rinser
+Cup
+Thermometer
+Tea & filter
+Tea portafilter
+Filter basket
+Info
+Documents
+App Downloads
+Derek answer bot
+Guides
+DE1 Quickstart Guide
+DE1 manual
+DE1app guide
+Coffee books
+Decent profiling
+Profile guide
+First Decent espresso
+Decent
+Contact us
+Factory Cafe
+About us
+Your orders
+Previous orders
+Ship to
+Currency
+Blog
+Bengle: ready for espresso in 72 seconds, ready to steam 20 seconds later
+dcamp explainer video
+First look at Bengle in London
+Introducing Decent Cocktails
+All blog posts
+Videos
+Why a portafilter funnel improves every espresso shot!
+Stacky: The space-saving latte cup for busy cafés
+Portafilter stands: an essential barista tool
+How Bengle is different: Decent’s next leap in espresso
+Works in Progress - Decent Espresso
+Decent DE1 - The World's Most Convenient Espresso Machine?
+All videos
+Customers
+Languages
+Deutsch
+Français
+Español
+العربية
+한글
+繁體
+簡體
+Menu
+Shop
+Machines
+DE1
+Bengle
+Accessories
+Half Decent Scale
+Tamper
+Funnel
+Owners
+Guides
+Documents
+App Downloads
+Warranty
+FAQs
+Derek answer bot
+Community
+Decent Forum
+Instagram
+Youtube
+WhatsApp
+Discord
+Home Barista
+Facebook Group
+Contact us
+News from Decent
+subscribe
+Decent's own text and photos may be reused under a Creative Commons Attribution 4.0 license.
+CC BY 4.0
+·
+Details
+Espresso Making Software
+You can try out our espresso making software on your computer.
+This will help you experience what it would be like to own our espresso machine.
+These programs also make it easier for people to develop their own extensions, skins and translations.
+Decaid: the next generation app
+iPad
+Android
+OSX
+Windows
+Linux
+Source
+Install Decaid on your iPad, from your Mac, with SideStep — no App Store needed.
+Requires iPadOS 16.7 or newer.
+Download the APK and install it straight onto your Android tablet.
+Decaid for Android (APK)
+Requires Android 9 or newer.
+Download the .zip, unzip it, and drag Decaid into your Applications folder.
+Decaid for macOS
+Requires macOS 13 (Ventura) or newer.
+Download the .zip, unzip it, and run Decaid.
+Decaid for Windows
+Requires 64-bit Windows 10 or newer.
+Download the tarball for your architecture, extract it, and run Decaid.
+Decaid for x86_64 Linux
+Decaid for aarch64 Linux
+Requires Ubuntu 22.04 or an equivalent or newer distribution, with GTK 3.
+Decaid is open source. Browse the code, file issues, or contribute on GitHub.
+decentespresso/decaid
+This is a brand new (2026) app for all operating systems.
+It will slowly be replacing the 10-year-old "de1app".
+Features our new Streamline skin and a redesigned profile editor.
+Many new community-created skins.
+For programmers: it's Javascript, has a well documented REST API and github-based extension mechanism.
+Try it now in your web browser →
+de1app: the classic app
+iPad
+Android
+OSX
+Linux
+Source
+Install the classic de1app directly on your iPad from your Mac with
+SideStep
+— no App Store needed.
+Old iPad (iOS 9) instructions
+Download the ready-to-run Decent app APK and install it straight onto your Android tablet.
+de1app for Android
+Android instructions
+Download the ready-to-run Decent app DMG and copy it to your Mac's Applications Directory.
+de1app for OSX
+Download the ready-to-run Decent app AppImage.
+de1app for x86_64 Linux
+de1app for aarch64 Linux
+Run ./de1plus.tcl. You will need Androwish or Undroidwish.
+Androwish
+Undroidwish
+decentespresso/de1app
+nightly
+stable
+Current versions:
+nightly 1.46.1.301
+stable 1.46.1.1
+dcamp: our community forum app
+An app for the Decent Espresso owners' forum.
+Read, post, chat and DM other owners and staff.
+Everything is translated to your language.
+Only for owners of our espresso machines.
+iPhone / iPad
+OSX
+Android
+Web
+Source
+Install dcamp on your iPad or iPhone, from your Mac, with SideStep — no App Store needed.
+Download the .zip, unzip it, and drag dcamp into your Applications folder.
+dcamp for macOS
+Requires macOS 14 (Sonoma) or newer.
+Download the APK and install it straight onto your Android phone or tablet.
+dcamp for Android (APK)
+Requires Android 8 or newer.
+Use dcamp right in your web browser — nothing to install.
+Open dcamp on the web
+dcamp is open source. Browse the code, file issues, or contribute on GitHub.
+Android source
+iOS source
