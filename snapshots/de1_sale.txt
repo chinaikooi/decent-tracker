@@ -47,6 +47,7 @@ Filter basket
 Info
 Documents
 App Downloads
+Decent commons
 Derek answer bot
 Guides
 DE1 Quickstart Guide
